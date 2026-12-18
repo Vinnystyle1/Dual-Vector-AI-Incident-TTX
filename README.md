@@ -2,11 +2,11 @@
 # Operation Dual-Vector Crisis: AI Cyber Incident Tabletop Exercise (TTX-02)
 ### A 3-Hour, HSEEP-Aligned Tabletop Exercise Testing Third-Party AI Failures, Out-of-Band Endpoint Recovery, and PQC/TLS Crypto-Agility
 
-[![NIST SP 800-84](https://csrc.nist.gov/pubs/sp/800/84/final)
-[![CISA CTEP](https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages)
-[![NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
-[![NIST CSF 2.0](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
-[![FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
+[NIST SP 800-84](https://csrc.nist.gov/pubs/sp/800/84/final)
+[CISA CTEP](https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages)
+[NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+[NIST CSF 2.0](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
+[FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)
 
 ---
 
